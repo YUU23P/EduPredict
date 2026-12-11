@@ -1,0 +1,20 @@
+{
+  "akurasi": 0.8533,
+  "f1": 0.8836,
+  "n_train": 1200,
+  "n_test": 300,
+  "fitur": [
+    "kehadiran",
+    "nilai_tugas",
+    "nilai_uts",
+    "jam_belajar",
+    "partisipasi"
+  ],
+  "importance": {
+    "kehadiran": 0.1302,
+    "nilai_tugas": 0.2299,
+    "nilai_uts": 0.3364,
+    "jam_belajar": 0.2381,
+    "partisipasi": 0.0653
+  }
+}
